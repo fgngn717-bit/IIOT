@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--_MODULUS=R06KLcMw9jRrVvA3uKl82t0bB4JpwDQjG3PeXZrAOlV0FV5arujksiaxMTXvnMhmkgEyZuPysKRdPJOqOLh1F+CpvKDw//2KjGll51pDeqFXBfaAZPaTZfGsXQA0L2X1lwwI3tzm/bNbGsVPDXrTQIPU0f9Z1cC+mgpxJ34syp0=-->
+<!--_SIG=hGlHe5E+W1hnfMlJ/WsVExUD8EsLV4Tj9snpwO+iNMdX5yHEXPByQO9poRZq+ii+ufnc9sOD/b52od3ytpsqbKTFumA9z8WfW2FEHeQeUdROtAoGIHVSj3nU+KrUk6zPOQSnQMjASlP84TytIF+WaO0u9Z/rXPzNB/zib1cY4Cc=-->
+<Setup Id="Proofing.zh-cn" Type="AddOn" Keyword="Proofing" Culture="zh-cn">
+	<Option Id="AlwaysInstalled" DefaultState="Local" DisallowAbsent="yes" DisallowAdvertise="yes" Hidden="yes"/>
+	<Option Id="Gimme_OnDemandData" DefaultState="Local" DisallowAbsent="yes" DisallowAdvertise="yes" Hidden="yes"/>
+	<Option Id="ProductFiles" DefaultState="Local" DisallowAbsent="yes" DisallowAdvertise="no">
+		<Option Id="SHAREDFiles" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no">
+			<Option Id="ProofingTools" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no">
+				<Option Id="ProofingTools_1033" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no">
+					<Option Id="FindAllWordFormsFiles_1033" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+					<Option Id="HyphenationFiles_1033" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+					<Option Id="OCR_1033" DefaultState="Absent" DisallowAbsent="no" DisallowAdvertise="no">
+						<OptionDependency Lead="DocumentImagingUtils"/>
+						<OptionDependency Lead="OneNoteFiles"/>
+					</Option>
+					<Option Id="SpellingAndGrammarFiles_1033" DefaultState="FollowParent" DisallowAbsent="no" DisallowAdvertise="no">
+						<OptionDependency Lead="OUTLOOKFiles"/>
+					</Option>
+					<Option Id="ThesaurusFiles_1033" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+				</Option>
+				<Option Id="ProofingTools_2052" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no">
+					<Option Id="FindAllWordFormsFiles_2052" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+					<Option Id="OCR_2052" DefaultState="Absent" DisallowAbsent="no" DisallowAdvertise="no">
+						<OptionDependency Lead="DocumentImagingUtils"/>
+						<OptionDependency Lead="OneNoteFiles"/>
+					</Option>
+					<Option Id="RRLoc_2052" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+					<Option Id="TranslationFiles_2052" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+					<Option Id="SpellingAndGrammarFiles_2052" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+				</Option>
+			</Option>
+		</Option>
+	</Option>
+	<PackageRef Path="Proofing.xml"/>
+	<PackageRef Path="Proof.en\Proof.xml" InstalledPath="..\Proof.en\Proof.xml"/>
+	<PackageRef Path="Proof.zh-cn\Proof.xml" InstalledPath="..\Proof.zh-cn\Proof.xml"/>
+	<LocalCache DownloadCode="{90150000-002C-0804-1000-0000000FF1CE}" SkuComponentDirectory="Proofing.zh-cn">
+		<File Id="Proofing.xml" MD5="DE2FE04DFD1FBCC71D4893453B4833BE" Size="0" RelativeCachePath="Proofing.xml" RelativeSourcePath="Proofing.xml"/>
+		<File Id="Proofing.msi" MD5="DCF0EEB7B40EE2FD6E195E42C0A09B4A" Size="806912" RelativeCachePath="Proofing.msi" RelativeSourcePath="Proofing.msi"/>
+		<File Id="Proof.en\Proof.xml" MD5="AE55E7CDC9D92D54690FFEF90FC4F0D6" Size="0" RelativeCachePath="Proof.en\Proof.xml" RelativeSourcePath="Proof.en\Proof.xml"/>
+		<File Id="Proof.en\Proof.msi" MD5="ADC26637622E3A9E3FF0E0A63217411A" Size="1839104" RelativeCachePath="Proof.en\Proof.msi" RelativeSourcePath="Proof.en\Proof.msi"/>
+		<File Id="Proof.en\Proof.cab" MD5="21AF971C086CAA7A726B23040492438D" Size="11088677" RelativeCachePath="Proof.en\Proof.cab" RelativeSourcePath="Proof.en\Proof.cab"/>
+		<File Id="Proof.zh-cn\Proof.xml" MD5="8575A6F325098ABACDA8E37974DA68A2" Size="0" RelativeCachePath="Proof.zh-cn\Proof.xml" RelativeSourcePath="Proof.zh-cn\Proof.xml"/>
+		<File Id="Proof.zh-cn\Proof.msi" MD5="A681E9BB11ECC21D08C73B690EAC03D5" Size="1855488" RelativeCachePath="Proof.zh-cn\Proof.msi" RelativeSourcePath="Proof.zh-cn\Proof.msi"/>
+		<File Id="Proof.zh-cn\Proof.cab" MD5="3BED1598BADA6CE5550B290D363C4EBE" Size="55813908" RelativeCachePath="Proof.zh-cn\Proof.cab" RelativeSourcePath="Proof.zh-cn\Proof.cab"/>
+		<File Id="Setup.xml" MD5="" Size="" RelativeCachePath="Setup.xml" RelativeSourcePath="Setup.xml"/>
+	</LocalCache>
+</Setup>

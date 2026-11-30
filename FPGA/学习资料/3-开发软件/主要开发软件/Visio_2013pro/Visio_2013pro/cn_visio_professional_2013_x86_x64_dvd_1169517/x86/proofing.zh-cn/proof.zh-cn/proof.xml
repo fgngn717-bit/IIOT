@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--_MODULUS=JLsaqKB05wqQKQ8qX4Sxo2UwRPWRPYc2MHt+6MOGjigwqpS30VxX/6P+CQ9ZhhteV48hf2v8G5wVVQXOY2rBaKOSJys+5ieI4MkHxGc1NWVSfuOfjkE8IQraNfiM+8pLd5kw2hhhezPp60Pj7dcjyG21kcf5CKuvRwrAQp3KEjI=-->
+<!--_SIG=g9OzdiIUlvUy0dq3Krs7GmqymSUxv5fC3zeKZtwVOcPDFoy1w/YY4JA/nJ7JDf9LHKSB78p/tOaSIo/Zp41pSWWeYkF/+05oKF3HEE0wlLMlhF4XVMSIclydJeVry+OvfzAw/Zs65J2d67487lFaJIgOOkugDnoa2YxCYyxuBBo=-->
+<Package Id="Proof.zh-cn" Type="MSI" Path="Proof.MSI" Version="1.0" ProductCode="{90150000-001F-0804-0000-0000000FF1CE}" MSIVersion="15.0.4420.1017" ProductLanguage="2052" Platform="x86">
+	<Feature Id="TranslationFiles_2052" Cost="16345794">
+		<OptionRef Id="TranslationFiles_2052"/>
+	</Feature>
+	<Feature Id="FindAllWordFormsFiles_2052" Cost="0">
+		<OptionRef Id="FindAllWordFormsFiles_2052"/>
+	</Feature>
+	<Feature Id="MsoInstalledPackagesScopedIntl_2052" Cost="0">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+	<Feature Id="Gimme_OnDemandData" Cost="0">
+		<OptionRef Id="Gimme_OnDemandData"/>
+	</Feature>
+	<Feature Id="TranslationChinese_2052" Cost="4136078">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+	<Feature Id="SpellingAndGrammarFiles_2052" Cost="15159426">
+		<OptionRef Id="SpellingAndGrammarFiles_2052"/>
+	</Feature>
+	<Feature Id="SetupXmlFiles" Cost="234">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+	<Feature Id="RRLoc_2052" Cost="130045485">
+		<OptionRef Id="RRLoc_2052"/>
+	</Feature>
+	<Feature Id="OCR_2052" Cost="6754984">
+		<OptionRef Id="OCR_2052"/>
+	</Feature>
+	<Feature Id="SetupControllerFiles" Cost="234">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+</Package>

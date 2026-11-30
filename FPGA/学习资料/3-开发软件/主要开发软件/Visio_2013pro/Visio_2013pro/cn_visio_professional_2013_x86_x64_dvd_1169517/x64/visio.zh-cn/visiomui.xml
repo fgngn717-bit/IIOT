@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--_MODULUS=RZ3VXzvCYV/gBvTzpjMaln7ULTIc9dDdaouWyXEylfGOCOJDxhYktlCvvoFqutso01P+0XyoSinfTT3WJ2I5jIjVKqnXC2huaCLSMvGxR4eNcuvbpbMa0Y5NtH0/K3g1SI6bUvK3aqE7gyM+pR5jjw4Jt2cifx5jg101AIJFt40=-->
+<!--_SIG=P+ryFOHtOb8et2n8k1J0y0n5iybU8dKMe71VDccA3pRr5/a7VzGZPMhFbdKNqZ/3AVoU62PeL/32FRTK3toAKmc5gFV3bo70pcvDEEvj0HUG5L8O8Qd2tzCT5O3mfbR8WC2qkZCcLOPsgRtIZ2GYgE8xc0iLAnbrp96TdPwh01c=-->
+<Package Id="VisioMUI.zh-cn" Type="MSI" Path="VisioMUI.MSI" Version="1.0" ProductCode="{90150000-0054-0804-1000-0000000FF1CE}" MSIVersion="15.0.4420.1017" ProductLanguage="2052" Platform="x64">
+	<Feature Id="VisMBorders_and_BackgroundsIntl_2052" Cost="402126">
+		<OptionRef Id="VisMSolutions"/>
+	</Feature>
+	<Feature Id="VisMFlowchartsIntl_2052" Cost="5326831">
+		<OptionRef Id="VisMProcess"/>
+	</Feature>
+	<Feature Id="VisMBrainstormingIntl_2052" Cost="232073">
+		<OptionRef Id="VisMBusiness"/>
+	</Feature>
+	<Feature Id="VisMDrilldownIntl_2052" Cost="1109335">
+		<OptionRef Id="VisMBusiness"/>
+	</Feature>
+	<Feature Id="VisMBlock_DiagramsIntl_2052" Cost="930473">
+		<OptionRef Id="VisMBasic"/>
+	</Feature>
+	<Feature Id="VisMBuilding_Plan_PROIntl_2052" Cost="4462272">
+		<OptionRef Id="VisMMapsFloorPlans"/>
+	</Feature>
+	<Feature Id="VisMSymbolsIntl_2052" Cost="364930">
+		<OptionRef Id="VisMSymbols"/>
+	</Feature>
+	<Feature Id="VisMIconSetsIntl_2052" Cost="59617">
+		<OptionRef Id="VisMSolutions"/>
+	</Feature>
+	<Feature Id="VisMProject_SchedulesIntl_2052" Cost="2037364">
+		<OptionRef Id="VisMSchedules"/>
+	</Feature>
+	<Feature Id="VisMAnnotationsIntl_2052" Cost="406622">
+		<OptionRef Id="VisMAnnotations"/>
+	</Feature>
+	<Feature Id="VisMNetwork_PROIntl_2052" Cost="3122909">
+		<OptionRef Id="VisMNetwork"/>
+	</Feature>
+	<Feature Id="VisProject_SchedulesIntl_2052" Cost="584584">
+		<OptionRef Id="VisSchedules"/>
+	</Feature>
+	<Feature Id="VisMNetworkIntl_2052" Cost="1235554">
+		<OptionRef Id="VisMNetwork"/>
+	</Feature>
+	<Feature Id="VisMCallouts_and_ConnectorsIntl_2052" Cost="259985">
+		<OptionRef Id="VisMCallouts_and_Connectors"/>
+	</Feature>
+	<Feature Id="VisMCustom_PatternsIntl_2052" Cost="176999">
+		<OptionRef Id="VisMCustom_Patterns"/>
+	</Feature>
+	<Feature Id="VisMMapsIntl_2052" Cost="1382971">
+		<OptionRef Id="VisMMapsFloorPlans"/>
+	</Feature>
+	<Feature Id="VisMDatabase_DesignIntl_2052" Cost="559786">
+		<OptionRef Id="VisMAdvancedEngineering"/>
+	</Feature>
+	<Feature Id="VisBuilding_PlanIntl_2052" Cost="71904">
+		<OptionRef Id="VisMapsFloorPlans"/>
+	</Feature>
+	<Feature Id="VisMBuilding_PlanIntl_2052" Cost="1763030">
+		<OptionRef Id="VisMMapsFloorPlans"/>
+	</Feature>
+	<Feature Id="VisMCAD_Drawing_DisplayIntl_2052" Cost="173332">
+		<OptionRef Id="VisMCAD_Drawing_Display"/>
+	</Feature>
+	<Feature Id="VisioHelpIntl_2052" Cost="356853">
+		<OptionRef Id="VisioHelp"/>
+	</Feature>
+	<Feature Id="VisMElectricalEngineeringIntl_2052" Cost="1568743">
+		<OptionRef Id="VisMAdvancedEngineering"/>
+	</Feature>
+	<Feature Id="VisioCoreIntl_2052" Cost="2742553">
+		<OptionRef Id="VISIOFiles"/>
+	</Feature>
+	<Feature Id="VisProcess_EngineeringIntl_2052" Cost="223392">
+		<OptionRef Id="VisEngineering"/>
+	</Feature>
+	<Feature Id="VisBuilding_Plan_PROIntl_2052" Cost="136040">
+		<OptionRef Id="VisMapsFloorPlans"/>
+	</Feature>
+	<Feature Id="VisCAD_Drawing_DisplayIntl_2052" Cost="52448">
+		<OptionRef Id="VisCAD_Drawing_Display"/>
+	</Feature>
+	<Feature Id="VisMThemeIntl_2052" Cost="146821">
+		<OptionRef Id="VisMSolutions"/>
+	</Feature>
+	<Feature Id="MsoInstalledPackagesScopedIntl_2052" Cost="0">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+	<Feature Id="VisFlowchartsIntl_2052" Cost="47728">
+		<OptionRef Id="VisFlowcharts"/>
+	</Feature>
+	<Feature Id="VisMForms_and_ChartsIntl_2052" Cost="812383">
+		<OptionRef Id="VisMBusiness"/>
+	</Feature>
+	<Feature Id="VisMFlowcharts_PROIntl_2052" Cost="602702">
+		<OptionRef Id="VisMProcess"/>
+	</Feature>
+	<Feature Id="VISIOProOnlyNonBootFilesIntl_2052" Cost="2166624">
+		<OptionRef Id="VISIOFiles"/>
+	</Feature>
+	<Feature Id="VisMInternet_DiagramsIntl_2052" Cost="1320467">
+		<OptionRef Id="VisMNetwork"/>
+	</Feature>
+	<Feature Id="VisMWorkflowIntl_2052" Cost="808957">
+		<OptionRef Id="VisMProcess"/>
+	</Feature>
+	<Feature Id="SetupControllerFiles" Cost="468">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+	<Feature Id="VisMSoftware_DesignIntl_2052" Cost="1638183">
+		<OptionRef Id="VisMAdvancedEngineering"/>
+	</Feature>
+	<Feature Id="VisMProcess_EngineeringIntl_2052" Cost="972575">
+		<OptionRef Id="VisMAdvancedEngineering"/>
+	</Feature>
+	<Feature Id="VisMStructureDiagramIntl_2052" Cost="168697">
+		<OptionRef Id="VisMSolutions"/>
+	</Feature>
+	<Feature Id="Gimme_OnDemandData" Cost="0">
+		<OptionRef Id="Gimme_OnDemandData"/>
+	</Feature>
+	<Feature Id="VisOrganization_ChartsIntl_2052" Cost="107248">
+		<OptionRef Id="VisBusiness"/>
+	</Feature>
+	<Feature Id="VisDrilldownIntl_2052" Cost="55408">
+		<OptionRef Id="VisBusiness"/>
+	</Feature>
+	<Feature Id="VisInternet_DiagramsIntl_2052" Cost="55920">
+		<OptionRef Id="VisNetwork"/>
+	</Feature>
+	<Feature Id="VisioHelp_PROIntl_2052" Cost="356801">
+		<OptionRef Id="VisioHelp"/>
+	</Feature>
+	<Feature Id="VisBrainstormingIntl_2052" Cost="42096">
+		<OptionRef Id="VisBusiness"/>
+	</Feature>
+	<Feature Id="VisWorkflowIntl_2052" Cost="39536">
+		<OptionRef Id="VisBusiness"/>
+	</Feature>
+	<Feature Id="VisMDataVisualizationIntl_2052" Cost="199701">
+		<OptionRef Id="VisMSolutions"/>
+	</Feature>
+	<Feature Id="VisioHelp_PRMIntl_2052" Cost="183229">
+		<OptionRef Id="VisioHelp"/>
+	</Feature>
+	<Feature Id="VisMOrganization_ChartsIntl_2052" Cost="1664649">
+		<OptionRef Id="VisMBusiness"/>
+	</Feature>
+	<Feature Id="SetupXmlFiles" Cost="468">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+	<Feature Id="VisMMechanical_EngineeringIntl_2052" Cost="1421997">
+		<OptionRef Id="VisMAdvancedEngineering"/>
+	</Feature>
+</Package>

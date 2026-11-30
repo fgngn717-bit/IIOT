@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--_MODULUS=Tv6k/OYgBmStqwXjn3S7H2A6q6WAuVUGaRnVhhFTL0w65QRaN4MQ4nDd6Cr6JnbU0BDmIwwZLiLEFSyzGWGU+I91zqrl96ltdJUScchf9guxAIoNg7TAhbQbPAvwkdWlmEe3xC/hGQrz0ZzvF1oVqbJ8ALW+sFgeXvN3hghfDIc=-->
+<!--_SIG=c2wkq/y+buvW8O/JalFGY+qQ2E0PqqaSIaQ2vUsNbvHvHnvwTPA/wbn7EIpgtvIw/lKgy4cYqs8m9NVM8um32JtNABPbpmo2YNf6hxsDsyELeRB9KQx+TbLgzc+fmNAIdW65305v0+fGmk2Tju1W5o7YGFfH3CixLIe1m6+Kj5M=-->
+<Package Id="Office64MUI.zh-cn" Type="MSI" Path="Office64MUI.MSI" Version="1.0" ProductCode="{90150000-002A-0804-1000-0000000FF1CE}" MSIVersion="15.0.4420.1017" ProductLanguage="2052" Platform="x64">
+	<Feature Id="OsmInvAgentResource64Intl_2052" Cost="6354">
+		<OptionRef Id="OsmSKUMain"/>
+	</Feature>
+	<Feature Id="OneNoteToLinkedNotesIEAddin64Intl_2052" Cost="0">
+		<OptionRef Id="OneNoteToLinkedNotesIntl"/>
+	</Feature>
+	<Feature Id="GrooveFiles64Intl_2052" Cost="6408304">
+		<OptionRef Id="GrooveFiles64Intl"/>
+	</Feature>
+	<Feature Id="SetupControllerFiles" Cost="468">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+	<Feature Id="Outlook64SearchShellRegIntl_2052" Cost="177376">
+		<OptionRef Id="Outlook64SearchShellRegIntl"/>
+	</Feature>
+	<Feature Id="ProductFilesIntl64_2052" Cost="11376">
+		<OptionRef Id="ProductFiles"/>
+	</Feature>
+	<Feature Id="LyncFiles64Intl_2052" Cost="3104928">
+		<OptionRef Id="LyncFiles64Intl"/>
+	</Feature>
+	<Feature Id="SetupXmlFiles" Cost="468">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+	<Feature Id="OfficeExample64bitFilesAIntl_2052" Cost="84">
+		<OptionRef Id="ProductFiles"/>
+	</Feature>
+	<Feature Id="VSTO64Intl_2052" Cost="48544">
+		<OptionRef Id="VSTO64"/>
+	</Feature>
+	<Feature Id="Gimme_OnDemandData" Cost="0">
+		<OptionRef Id="Gimme_OnDemandData"/>
+	</Feature>
+	<Feature Id="MsoInstalledPackagesScopedIntl_2052" Cost="0">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+	<Feature Id="OfficeExample64bitFilesBIntl_2052" Cost="84">
+		<OptionRef Id="TOOLSFiles"/>
+	</Feature>
+</Package>

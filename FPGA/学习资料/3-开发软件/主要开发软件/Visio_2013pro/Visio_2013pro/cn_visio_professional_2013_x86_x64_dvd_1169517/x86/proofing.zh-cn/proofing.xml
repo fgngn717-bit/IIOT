@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--_MODULUS=igoJKlXj/39NJIpkb8twun79cqD63KTOP/ikMaO5Dp57QuTr1MPxuZK4s0J2ciso2J/cykDSWG68xZ4MpPp0WdU51SbeZyB2mbBxYSeg545dM2LbyDM0I5MQ0z0Fcxofa30arFpdHKecKhp3QL6qRHtssFsqwc/Zbw2SCUKIVlg=-->
+<!--_SIG=hQq72TA1T8g6fwWl4V2jETL5c4uronzJi4cFrjLVEHEDolPoHNGjOrBGzVt9vzKtHhxNv6tvhIltFXnSe+GOH1UJ23fzJ6s1O6ZQGXfuAx9+mxHnExHgal+U04atpoGe1J/LfO78sfKlm3LGqExlg9rdXBJbJ2g05aueYCw2qG8=-->
+<Package Id="Proofing.zh-cn" Type="MSI" Path="Proofing.MSI" Version="1.0" ProductCode="{90150000-002C-0804-0000-0000000FF1CE}" MSIVersion="15.0.4420.1017" ProductLanguage="2052" Platform="x86">
+	<Feature Id="MsoInstalledPackagesScopedIntl_2052" Cost="0">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+	<Feature Id="SetupXmlFiles" Cost="468">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+	<Feature Id="SetupControllerFiles" Cost="468">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+	<Feature Id="Gimme_OnDemandData" Cost="0">
+		<OptionRef Id="Gimme_OnDemandData"/>
+	</Feature>
+</Package>
