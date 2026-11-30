@@ -43,3 +43,26 @@ Thumbs.db
 desktop.ini
 .DS_Store
 $RECYCLE.BIN/
+
+# ===================== 4. 超过 100MB 的单文件（GitHub 硬性拒收，仅保留本地） =====================
+# Keil / CubeMX 安装程序
+Keil5 MDK/Keil5 MDK/MDK524a.EXE
+Keil5 MDK/Keil5 MDK/MDK524a.zip
+Keil5 MDK/Keil5 MDK/支持包.zip
+Keil5 MDK/Keil5/A盘（资料盘）/5-开发软件/STM32CUBEMX/en.stm32cubemx-win_v6.4.0.zip
+Keil5 MDK/Keil5/A盘（资料盘）/5-开发软件/STM32CUBEMX/en.stm32cubemx-win_v6.4.0/SetupSTM32CubeMX-6.4.0-Win.exe
+Keil5 MDK/Keil5/A盘（资料盘）/1-程序源码_教程文档/9-[野火]《电机应用开发实战指南—基于STM32》/X-CUBE-MCSDK-FUL_5.4.4.exe
+Keil5 MDK/Keil5/A盘（资料盘）/1-程序源码_教程文档/9-[野火]《电机应用开发实战指南—基于STM32》/en.stm32cubemx_v6-0-1.zip
+
+# 野火例程压缩包（与已解压的源码目录重复）
+Keil5 MDK/Keil5/A盘（资料盘）/1-程序源码_教程文档/1-[野火]《STM32库开发实战指南》(标准库源码)【优先学习】/视频课件PPT.rar
+Keil5 MDK/Keil5/A盘（资料盘）/1-程序源码_教程文档/2-[野火]《STM32 HAL库开发实战指南》(HAL库源码)/1-书籍配套例程-F103RCMINI_20211020.zip
+Keil5 MDK/Keil5/A盘（资料盘）/1-程序源码_教程文档/4-[野火]《uCOS-III内核实现与应用开发实战指南》/2-uCOS-III源码及官方参考资料.rar
+Keil5 MDK/Keil5/A盘（资料盘）/1-程序源码_教程文档/6-[野火]《emWin实战指南》/1-书籍配套程序/ebf_emwin_tutorial_code_stm32f103_mini_20211231.zip
+Keil5 MDK/Keil5/A盘（资料盘）/1-程序源码_教程文档/6-[野火]《emWin实战指南》/3-uCOS_emWin例程/ebf_stm32f103_mini_emwin_demo_20211231.zip
+Keil5 MDK/Keil5/A盘（资料盘）/1-程序源码_教程文档/8-[野火]《emXGUI实战指南》系列/1-emXGUI入门程序/2-入门程序_MCU平台/emXGUI_tutorial_code_20220105.zip
+Keil5 MDK/Keil5/A盘（资料盘）/1-程序源码_教程文档/9-[野火]《电机应用开发实战指南—基于STM32》/开发板例程/电机教程例程_步进_有刷_无刷/ebf_motor_tutorial_code_stm32f103_mini_20220105.zip
+Keil5 MDK/Keil5/STM32入门教程资料/程序源码.zip
+
+# 百度网盘未下载完成的残片（纯垃圾，可删）
+Keil5 MDK/Keil5/STM32入门教程资料/Keil5 MDK.zip.baiduyun.p/
