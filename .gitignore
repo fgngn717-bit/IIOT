@@ -1,0 +1,45 @@
+# ===================== 1. Keil 编译产物 / 中间文件 =====================
+# 编译生成的可执行文件与镜像
+*.hex
+*.bin
+*.elf
+*.axf
+*.s19
+*.mot
+
+# 编译中间文件
+*.o
+*.obj
+*.d
+*.crf
+*.dep
+*.lnp
+*.m51
+*.sct
+*.lst
+*.map
+*.htm
+*.build_log.htm
+*.tra
+*.iex
+*.__i
+*.bak
+*.dep
+
+# 输出目录（Keil 默认输出文件常放这里）
+Objects/
+Listings/
+Output/
+
+# ===================== 2. Keil 个人本地配置（不该共享） =====================
+*.uvopt
+*.uvgui.*
+*.uvguix.*
+*.opt
+*.scvd
+
+# ===================== 3. 系统垃圾文件 =====================
+Thumbs.db
+desktop.ini
+.DS_Store
+$RECYCLE.BIN/
