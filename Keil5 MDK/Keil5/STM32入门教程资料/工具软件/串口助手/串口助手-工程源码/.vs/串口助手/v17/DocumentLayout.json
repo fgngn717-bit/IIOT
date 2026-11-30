@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u674E\u80B2\u519B\\Desktop\\Keil5 MDK\\Keil5\\STM32\u5165\u95E8\u6559\u7A0B\u8D44\u6599\\\u5DE5\u5177\u8F6F\u4EF6\\\u4E32\u53E3\u52A9\u624B\\\u4E32\u53E3\u52A9\u624B-\u5DE5\u7A0B\u6E90\u7801\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{729DA371-9F2E-4D42-8442-292DB0F5825D}|\u4E32\u53E3\u52A9\u624B\\\u4E32\u53E3\u52A9\u624B.csproj|c:\\users\\\u674E\u80B2\u519B\\desktop\\keil5 mdk\\keil5\\stm32\u5165\u95E8\u6559\u7A0B\u8D44\u6599\\\u5DE5\u5177\u8F6F\u4EF6\\\u4E32\u53E3\u52A9\u624B\\\u4E32\u53E3\u52A9\u624B-\u5DE5\u7A0B\u6E90\u7801\\\u4E32\u53E3\u52A9\u624B\\icon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{729DA371-9F2E-4D42-8442-292DB0F5825D}|\u4E32\u53E3\u52A9\u624B\\\u4E32\u53E3\u52A9\u624B.csproj|solutionrelative:\u4E32\u53E3\u52A9\u624B\\icon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{729DA371-9F2E-4D42-8442-292DB0F5825D}|\u4E32\u53E3\u52A9\u624B\\\u4E32\u53E3\u52A9\u624B.csproj|C:\\Users\\\u674E\u80B2\u519B\\Desktop\\Keil5 MDK\\Keil5\\STM32\u5165\u95E8\u6559\u7A0B\u8D44\u6599\\\u5DE5\u5177\u8F6F\u4EF6\\\u4E32\u53E3\u52A9\u624B\\\u4E32\u53E3\u52A9\u624B-\u5DE5\u7A0B\u6E90\u7801\\\u4E32\u53E3\u52A9\u624B\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{729DA371-9F2E-4D42-8442-292DB0F5825D}|\u4E32\u53E3\u52A9\u624B\\\u4E32\u53E3\u52A9\u624B.csproj|solutionrelative:\u4E32\u53E3\u52A9\u624B\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "icon.ico - Icon [48x48, 4 \u4F4D, BMP]",
+              "DocumentMoniker": "C:\\Users\\\u674E\u80B2\u519B\\Desktop\\Keil5 MDK\\Keil5\\STM32\u5165\u95E8\u6559\u7A0B\u8D44\u6599\\\u5DE5\u5177\u8F6F\u4EF6\\\u4E32\u53E3\u52A9\u624B\\\u4E32\u53E3\u52A9\u624B-\u5DE5\u7A0B\u6E90\u7801\\\u4E32\u53E3\u52A9\u624B\\icon.ico",
+              "RelativeDocumentMoniker": "\u4E32\u53E3\u52A9\u624B\\icon.ico",
+              "ToolTip": "C:\\Users\\\u674E\u80B2\u519B\\Desktop\\Keil5 MDK\\Keil5\\STM32\u5165\u95E8\u6559\u7A0B\u8D44\u6599\\\u5DE5\u5177\u8F6F\u4EF6\\\u4E32\u53E3\u52A9\u624B\\\u4E32\u53E3\u52A9\u624B-\u5DE5\u7A0B\u6E90\u7801\\\u4E32\u53E3\u52A9\u624B\\icon.ico - Icon [48x48, 4 \u4F4D, BMP]",
+              "RelativeToolTip": "\u4E32\u53E3\u52A9\u624B\\icon.ico - Icon [48x48, 4 \u4F4D, BMP]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2025-05-12T11:42:11.273Z",
+              "EditorCaption": " - Icon [48x48, 4 \u4F4D, BMP]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\\u674E\u80B2\u519B\\Desktop\\Keil5 MDK\\Keil5\\STM32\u5165\u95E8\u6559\u7A0B\u8D44\u6599\\\u5DE5\u5177\u8F6F\u4EF6\\\u4E32\u53E3\u52A9\u624B\\\u4E32\u53E3\u52A9\u624B-\u5DE5\u7A0B\u6E90\u7801\\\u4E32\u53E3\u52A9\u624B\\Form1.cs",
+              "RelativeDocumentMoniker": "\u4E32\u53E3\u52A9\u624B\\Form1.cs",
+              "ToolTip": "C:\\Users\\\u674E\u80B2\u519B\\Desktop\\Keil5 MDK\\Keil5\\STM32\u5165\u95E8\u6559\u7A0B\u8D44\u6599\\\u5DE5\u5177\u8F6F\u4EF6\\\u4E32\u53E3\u52A9\u624B\\\u4E32\u53E3\u52A9\u624B-\u5DE5\u7A0B\u6E90\u7801\\\u4E32\u53E3\u52A9\u624B\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "\u4E32\u53E3\u52A9\u624B\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T11:42:11.033Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
