@@ -1,0 +1,9 @@
+
+
+C:/Users/??/Desktop/A?¨¬¡ê¡§¡Á¨º¨¢??¨¬¡ê?/2-¨°¡ã?e?a?¡ä¨ª?¨º¨¦o??¡¥¡ê¡§?¡ä¡ä¨²??¨°??¡ã??¦Ì¦Ì¡ê?/?¡Â¨ª?Mini/ebf_ep4ce10_mini_tutorial_code_20211223/20_freq_meter/quartus_prj/ip_core/clk_test_gen/clk_test_gen.v
+
+Sep 12 07PM:18:42>: File C:/Users/??/Desktop/A?¨¬¡ê¡§¡Á¨º¨¢??¨¬¡ê?/2-¨°¡ã?e?a?¡ä¨ª?¨º¨¦o??¡¥¡ê¡§?¡ä¡ä¨²??¨°??¡ã??¦Ì¦Ì¡ê?/?¡Â¨ª?Mini/ebf_ep4ce10_mini_tutorial_code_20211223/20_freq_meter/quartus_prj/ip_core/clk_test_gen/clk_test_gen.cnxerr could not be opened
+
+C:/Users/??/Desktop/A?¨¬¡ê¡§¡Á¨º¨¢??¨¬¡ê?/2-¨°¡ã?e?a?¡ä¨ª?¨º¨¦o??¡¥¡ê¡§?¡ä¡ä¨²??¨°??¡ã??¦Ì¦Ì¡ê?/?¡Â¨ª?Mini/ebf_ep4ce10_mini_tutorial_code_20211223/20_freq_meter/quartus_prj/ip_core/clk_gen/clk_gen.v
+
+Sep 12 07PM:18:44>: File C:/Users/??/Desktop/A?¨¬¡ê¡§¡Á¨º¨¢??¨¬¡ê?/2-¨°¡ã?e?a?¡ä¨ª?¨º¨¦o??¡¥¡ê¡§?¡ä¡ä¨²??¨°??¡ã??¦Ì¦Ì¡ê?/?¡Â¨ª?Mini/ebf_ep4ce10_mini_tutorial_code_20211223/20_freq_meter/quartus_prj/ip_core/clk_gen/clk_gen.cnxerr could not be opened
