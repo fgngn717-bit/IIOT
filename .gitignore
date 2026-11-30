@@ -38,13 +38,21 @@ Output/
 *.opt
 *.scvd
 
-# ===================== 3. 系统垃圾文件 =====================
+# ===================== 3. ESP-IDF / PlatformIO 编译产物 =====================
+build/
+.pio/
+.pioenvs/
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# ===================== 4. 系统垃圾文件 =====================
 Thumbs.db
 desktop.ini
 .DS_Store
 $RECYCLE.BIN/
 
-# ===================== 4. 超过 100MB 的单文件（GitHub 硬性拒收，仅保留本地） =====================
+# ===================== 5. 超过 100MB 的单文件（GitHub 硬性拒收，仅保留本地） =====================
 # Keil / CubeMX 安装程序
 Keil5 MDK/Keil5 MDK/MDK524a.EXE
 Keil5 MDK/Keil5 MDK/MDK524a.zip
