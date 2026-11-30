@@ -1,0 +1,5 @@
+
+
+C:/Users/??/Desktop/A?¨¬¡ê¡§¡Á¨º¨¢??¨¬¡ê?/2-¨°¡ã?e?a?¡ä¨ª?¨º¨¦o??¡¥¡ê¡§?¡ä¡ä¨²??¨°??¡ã??¦Ì¦Ì¡ê?/?¡Â¨ª?Pro/ebf_ep4ce10_pro_tutorial_code_20211223/38_eeprom_byte_rd_wr/quartus_prj/ip_core/fifo_data/fifo_data.v
+
+Feb 08 05PM:40:54>: File C:/Users/??/Desktop/A?¨¬¡ê¡§¡Á¨º¨¢??¨¬¡ê?/2-¨°¡ã?e?a?¡ä¨ª?¨º¨¦o??¡¥¡ê¡§?¡ä¡ä¨²??¨°??¡ã??¦Ì¦Ì¡ê?/?¡Â¨ª?Pro/ebf_ep4ce10_pro_tutorial_code_20211223/38_eeprom_byte_rd_wr/quartus_prj/ip_core/fifo_data/fifo_data.cnxerr could not be opened
