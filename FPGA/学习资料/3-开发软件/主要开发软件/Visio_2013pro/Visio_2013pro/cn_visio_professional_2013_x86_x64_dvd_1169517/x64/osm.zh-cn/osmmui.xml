@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--_MODULUS=XaJIDuDyGLYDOdXkNXzrs5plWvDsRrHZ8WXdjkCE1g2s/DngUdtjgjU3MglUv+wCSaZkN5mam4A010ayzlibZXSveNF2GXI/WNde0xxhg0Y78rYE8ePNGljnuNPBd20/wVHeGHjDyzimJ0ey63esgr0tGrdNCjpop41PIuszglQ=-->
+<!--_SIG=DPT5logvL436avQmZoHvxlfFBtPzq8hHa/4f6L6xXIwug94aniccv9NE8g/iaFzcqriszRHz4Fq07n2vKqdFMUwhWjsiRN0q480QUr8zdvCWpRfcVcLO+8Uy0eS1/wxmE6lQD/hrBkFUkTY5PS9hJUIOI5qbIALUiiJZyrSgjjw=-->
+<Package Id="OSMMUI.zh-cn" Type="MSI" Path="OSMMUI.MSI" Version="1.0" ProductCode="{90150000-00E1-0804-1000-0000000FF1CE}" MSIVersion="15.0.4420.1017" ProductLanguage="2052" Platform="x64">
+	<Feature Id="MsoInstalledPackagesScopedIntl_2052" Cost="0">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+	<Feature Id="SetupXmlFiles" Cost="468">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+	<Feature Id="OsmInvAgentResourceIntl_2052" Cost="6354">
+		<OptionRef Id="OsmSKUMain"/>
+	</Feature>
+	<Feature Id="SetupControllerFiles" Cost="468">
+		<OptionRef Id="AlwaysInstalled"/>
+	</Feature>
+	<Feature Id="Gimme_OnDemandData" Cost="0">
+		<OptionRef Id="Gimme_OnDemandData"/>
+	</Feature>
+</Package>

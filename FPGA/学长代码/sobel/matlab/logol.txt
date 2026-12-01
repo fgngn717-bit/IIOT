@@ -1,0 +1,201 @@
+/*
+此实验实现了以下功能：
+
+1.统计字符频率：统计输入字符串中每个字符的出现次数
+
+2.构建哈夫曼树：根据字符频率构建最优二叉树
+
+3.生成哈夫曼编码：为每个字符生成前缀编码
+
+4，编码字符串：将原始字符串转换为哈夫曼编码
+
+5.解码字符串：将哈夫曼编码转换回原始字符串
+
+*/
+
+
+#include <iostream>
+#include <string>
+#include <algorithm>
+#include <vector>
+#include <map>
+using namespace std;
+
+typedef struct {
+    int weight;
+    int parent, lchild, rchild;
+} HTNode, * HuffmanTree;
+
+typedef char** HuffmanCode;
+
+void Select(HuffmanTree HT, int n, int& s1, int& s2) {
+    int min1 = 1000000, min2 = 1000000;
+    s1 = s2 = 0;
+
+    for (int i = 1; i <= n; i++) {
+        if (HT[i].parent == 0) {
+            if (HT[i].weight < min1) {
+                min2 = min1;
+                s2 = s1;
+                min1 = HT[i].weight;
+                s1 = i;
+            }
+            else if (HT[i].weight < min2) {
+                min2 = HT[i].weight;
+                s2 = i;
+            }
+        }
+    }
+}
+//构建哈夫曼树
+void CreateHuffmanTree(HuffmanTree& HT, int n, vector<int>& weights) {
+    if (n <= 1) return;
+    int m = 2 * n - 1;
+    HT = new HTNode[m + 1];
+
+    for (int i = 1; i <= m; i++) {
+        HT[i].parent = 0;
+        HT[i].lchild = 0;
+        HT[i].rchild = 0;
+        if (i <= n) {
+            HT[i].weight = weights[i - 1];
+        }
+        else {
+            HT[i].weight = 0;
+        }
+    }
+    
+    for (int i = n + 1; i <= m; i++) {
+        int s1, s2;
+        Select(HT, i - 1, s1, s2);
+        HT[s1].parent = i;
+        HT[s2].parent = i;
+        HT[i].lchild = s1;
+        HT[i].rchild = s2;
+        HT[i].weight = HT[s1].weight + HT[s2].weight;
+    }
+}
+//生成哈夫曼编码
+void CreateHuffmanCode(HuffmanTree HT, HuffmanCode& HC, int n) {
+    HC = new char* [n + 1];
+    vector<char> cd(n);
+    cd[n - 1] = '\0';
+
+    for (int i = 1; i <= n; i++) {
+        int start = n - 1;
+        int c = i;
+        int f = HT[i].parent;
+
+        while (f != 0) {
+            start--;
+            if (HT[f].lchild == c) {
+                cd[start] = '0';
+            }
+            else {
+                cd[start] = '1';
+            }
+            c = f;
+            f = HT[f].parent;
+        }
+        HC[i] = new char[n - start + 1];
+        int j;
+        for (j = 0; j < n - start; j++) {
+            HC[i][j] = cd[start + j];
+        }
+        HC[i][j] = '\0';
+    }
+}
+
+int main() {
+    string str;
+    while (cin >> str && str != "0") {
+        // 统计字符频率
+        map<char, int> freq;
+        for (char c : str) {
+            if (c >= 'a' && c <= 'z') {
+                freq[c]++;
+            }
+        }
+
+        int n = freq.size();
+        vector<char> chars;
+        vector<int> weights;
+
+        // 按ASCII码顺序处理字符
+        for (char c = 'a'; c <= 'z'; c++) {
+            if (freq.count(c)) {
+                chars.push_back(c);
+                weights.push_back(freq[c]);
+            }
+        }
+
+        // 输出字符频率
+        for (int i = 0; i < n; i++) {
+            cout << chars[i] << ":" << weights[i];
+            if (i < n - 1) cout << " ";
+        }
+        cout << endl;
+
+        // 创建哈夫曼树
+        HuffmanTree HT = nullptr;
+        CreateHuffmanTree(HT, n, weights);
+
+        // 输出哈夫曼树存储结构
+        int m = 2 * n - 1;
+        for (int i = 1; i <= m; i++) {
+            cout << i << " " << HT[i].weight << " " << HT[i].parent
+                << " " << HT[i].lchild << " " << HT[i].rchild << endl;
+        }
+
+        // 创建哈夫曼编码
+        HuffmanCode HC = nullptr;
+        CreateHuffmanCode(HT, HC, n);
+
+        // 输出哈夫曼编码
+        for (int i = 0; i < n; i++) {
+            cout << chars[i] << ":" << HC[i + 1];
+            if (i < n - 1) cout << " ";
+        }
+        cout << endl;
+
+        // 创建字符到编码的映射
+        map<char, string> charToCode;
+        for (int i = 0; i < n; i++) {
+            charToCode[chars[i]] = HC[i + 1];
+        }
+
+        // 编码字符串
+        string encodedStr = "";
+        for (char c : str) {
+            encodedStr += charToCode[c];
+        }
+        cout << encodedStr << endl;
+
+        // 解码字符串
+        string decodedStr = "";
+        int current = m; // 从根节点开始
+        for (char bit : encodedStr) {
+            if (bit == '0') {
+                current = HT[current].lchild;
+            }
+            else {
+                current = HT[current].rchild;
+            }
+
+            if (current <= n) { // 到达叶子节点 
+                decodedStr += chars[current - 1];
+                current = m; // 回到根节点
+            }
+        }
+        cout << decodedStr << endl;
+
+        // 释放内存
+        for (int i = 1; i <= n; i++) {
+            delete[] HC[i];
+        }
+        delete[] HC;
+        delete[] HT;
+    }
+
+    return 0;
+}

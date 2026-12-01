@@ -1,0 +1,5 @@
+FPGA ADDA模块例程说明请下载使用的野火开发板资料
+看教程中的 简易电压表的设计与验证  和  简易DDS信号发生器的设计与验证  章节
+
+
+https://doc.embedfire.com/products/link/zh/latest/fpga/ebf_altera-ep4ce10.html

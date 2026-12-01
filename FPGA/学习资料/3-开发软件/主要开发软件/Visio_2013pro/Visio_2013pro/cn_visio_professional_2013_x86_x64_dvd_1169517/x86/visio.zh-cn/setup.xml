@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--_MODULUS=SLOuu5JOztluYlgsf72Rob/7wBPVHnjXigGv5I5h2sCgIg/3KRLddpYk7gvSJG5w/8yK1aFsfxOB79AJSCJc5eG3kKCHKtqPpbHl5FaV31kNquwZfN9CNVkQad3vJCgvMLkfXuLvltaY1LL5Orm8zQIWpkczVYs0tdnRdf3Gmgc=-->
+<!--_SIG=+LCcW5P7v7TInVh6bLRTSV/kqmBQ4jps1yqTxCtCgJObVOAUzpXZpbkNQigd3ZUBUQ3tM2ENv7oYYUIArd0lc80N8K/R2PmMF6NB1uVMrQvu4wk6Htt8y/977HdEYein6pryoZGCoCfZWOUo+ts6wu3AYCalz1DxroHZo4Q6SCU=-->
+<Setup Id="Visio.zh-cn" Type="AddOn" Keyword="VisioMUI" Culture="zh-cn">
+	<Option Id="AlwaysInstalled" DefaultState="Local" DisallowAbsent="yes" DisallowAdvertise="yes" Hidden="yes"/>
+	<Option Id="Gimme_OnDemandData" DefaultState="Local" DisallowAbsent="yes" DisallowAdvertise="yes" Hidden="yes"/>
+	<Option Id="ProductFiles" DefaultState="Local" DisallowAbsent="yes" DisallowAdvertise="no">
+		<Option Id="VISIOFiles" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no">
+			<Option Id="VisMAddons" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no">
+				<Option Id="VisMAnnotations" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+				<Option Id="VisMCAD_Drawing_Display" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+				<Option Id="VisMCallouts_and_Connectors" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+				<Option Id="VisMCustom_Patterns" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+				<Option Id="VisMSymbols" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+			</Option>
+			<Option Id="VisMSolutions" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no">
+				<Option Id="VisMAdvancedEngineering" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+				<Option Id="VisMBasic" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+				<Option Id="VisMBusiness" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+				<Option Id="VisMMapsFloorPlans" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+				<Option Id="VisMNetwork" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+				<Option Id="VisMProcess" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+				<Option Id="VisMSchedules" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no"/>
+			</Option>
+			<Option Id="VisioHelp" DefaultState="Local" DisallowAbsent="yes" DisallowAdvertise="no" Hidden="yes"/>
+			<Option Id="VisBusiness" DefaultState="Absent" DisallowAbsent="no" DisallowAdvertise="no" Hidden="yes">
+				<OptionDependency Lead="VisMBusiness"/>
+				<OptionDependency Lead="VisUSBusiness"/>
+			</Option>
+			<Option Id="VisCAD_Drawing_Display" DefaultState="Absent" DisallowAbsent="no" DisallowAdvertise="no" Hidden="yes">
+				<OptionDependency Lead="VisMCAD_Drawing_Display"/>
+				<OptionDependency Lead="VisUSCAD_Drawing_Display"/>
+			</Option>
+			<Option Id="VisEngineering" DefaultState="Absent" DisallowAbsent="no" DisallowAdvertise="no" Hidden="yes">
+				<OptionDependency Lead="VisMAdvancedEngineering"/>
+				<OptionDependency Lead="VisUSAdvancedEngineering"/>
+			</Option>
+			<Option Id="VisFlowcharts" DefaultState="Absent" DisallowAbsent="no" DisallowAdvertise="no" Hidden="yes">
+				<OptionDependency Lead="VisMProcess"/>
+				<OptionDependency Lead="VisUSProcess"/>
+			</Option>
+			<Option Id="VisMapsFloorPlans" DefaultState="Absent" DisallowAbsent="no" DisallowAdvertise="no" Hidden="yes">
+				<OptionDependency Lead="VisMMapsFloorPlans"/>
+				<OptionDependency Lead="VisUSMapsFloorPlans"/>
+			</Option>
+			<Option Id="VisNetwork" DefaultState="Absent" DisallowAbsent="no" DisallowAdvertise="no" Hidden="yes">
+				<OptionDependency Lead="VisMNetwork"/>
+				<OptionDependency Lead="VisUSNetwork"/>
+			</Option>
+			<Option Id="VisSchedules" DefaultState="Absent" DisallowAbsent="no" DisallowAdvertise="no" Hidden="yes">
+				<OptionDependency Lead="VisMSchedules"/>
+				<OptionDependency Lead="VisUSSchedules"/>
+			</Option>
+		</Option>
+	</Option>
+	<PackageRef Path="VisioMUI.xml"/>
+	<LocalCache DownloadCode="{90150000-0054-0804-0000-0000000FF1CE}" SkuComponentDirectory="Visio.zh-cn">
+		<File Id="VisioMUI.xml" MD5="EB0EF02856D20F13B830ED93B48AAAF2" Size="0" RelativeCachePath="VisioMUI.xml" RelativeSourcePath="VisioMUI.xml"/>
+		<File Id="VisioMUI.msi" MD5="82CCA5FA12315183733656E64EBD4933" Size="2052096" RelativeCachePath="VisioMUI.msi" RelativeSourcePath="VisioMUI.msi"/>
+		<File Id="VisioLR.cab" MD5="0BB9E5CD0A723FB83DD376A7B250088E" Size="21937803" RelativeCachePath="VisioLR.cab" RelativeSourcePath="VisioLR.cab"/>
+		<File Id="Setup.xml" MD5="" Size="" RelativeCachePath="Setup.xml" RelativeSourcePath="Setup.xml"/>
+	</LocalCache>
+</Setup>

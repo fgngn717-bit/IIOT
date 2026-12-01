@@ -1,0 +1,240 @@
+#include <iostream>
+#include <stack>
+#include <string>
+#include <cstdlib>
+#include <iomanip>
+using namespace std;
+
+#define MAXSIZE 100
+#define OK 1
+#define ERROR 0
+#define OVERFLOW -2
+
+typedef int SElemType;
+
+// 顺序栈结构定义
+typedef struct {
+    SElemType* base;
+    SElemType* top;
+    int stacksize;
+} SqStack;
+
+// 顺序栈基本操作
+int InitStack(SqStack& S) {
+    S.base = new SElemType[MAXSIZE];
+    if (!S.base) exit(OVERFLOW);
+    S.top = S.base;
+    S.stacksize = MAXSIZE;
+    return OK;
+}
+
+int Push(SqStack& S, SElemType e) {
+    if (S.top - S.base == S.stacksize) return ERROR;
+    *S.top++ = e;
+    return OK;
+}
+
+int Pop(SqStack& S, SElemType& e) {
+    if (S.top == S.base) return ERROR;
+    e = *--S.top;
+    return OK;
+}
+
+int GetTop(SqStack S, SElemType& e) {
+    if (S.top == S.base) return ERROR;
+    e = *(S.top - 1);
+    return OK;
+}
+
+int StackEmpty(SqStack S) {
+    return (S.top == S.base) ? 1 : 0;
+}
+
+// 数制转换函数
+void Conversion(int N) {
+    SqStack S;
+    SElemType e;
+    InitStack(S);
+
+    cout << "十进制数 " << N << " 转换为八进制数是：";
+
+    while (N) {
+        Push(S, N % 8);
+        N = N / 8;
+    }
+
+    while (!StackEmpty(S)) {
+        Pop(S, e);
+        cout << e;
+    }
+    cout << endl;
+}
+
+// 表达式求值相关函数
+int getPriority(char op) {
+    if (op == '+' || op == '-') return 1;
+    if (op == '*' || op == '/') return 2;
+    if (op == '(') return 0;
+    return -1;
+}
+
+void calculate(stack<double>& numStack, stack<char>& opStack) {
+    double b = numStack.top(); numStack.pop();
+    double a = numStack.top(); numStack.pop();
+    char op = opStack.top(); opStack.pop();
+    double res;
+    switch (op) {
+    case '+': res = a + b; break;
+    case '-': res = a - b; break;
+    case '*': res = a * b; break;
+    case '/':
+        if (b == 0) {
+            cout << "错误：除数不能为零！" << endl;
+            exit(1);
+        }
+        res = a / b;
+        break;
+    }
+    numStack.push(res);
+}
+
+double evaluateExpression(string expr) {
+    stack<double> numStack;
+    stack<char> opStack;
+    string numStr;
+
+    for (int i = 0; i < expr.size(); i++) {
+        char c = expr[i];
+        if (isdigit(c) || c == '.') {
+            numStr += c;
+        }
+        else {
+            if (!numStr.empty()) {
+                numStack.push(atof(numStr.c_str()));
+                numStr.clear();
+            }
+            if (c == '=') {
+                while (!opStack.empty()) {
+                    calculate(numStack, opStack);
+                }
+                break;
+            }
+            else if (c == '(') {
+                opStack.push(c);
+            }
+            else if (c == ')') {
+                while (opStack.top() != '(') {
+                    calculate(numStack, opStack);
+                }
+                opStack.pop();
+            }
+            else {
+                while (!opStack.empty() && getPriority(c) <= getPriority(opStack.top())) {
+                    calculate(numStack, opStack);
+                }
+                opStack.push(c);
+            }
+        }
+    }
+    return numStack.top();
+}
+
+// 显示菜单
+void showMenu() {
+    cout << "1. 顺序栈基本操作演示" << endl;
+    cout << "2. 数制转换（十进制转八进制）" << endl;
+    cout << "3. 表达式求值" << endl;
+    cout << "0. 退出系统" << endl;
+    cout << "请选择功能（0-3）：";
+}
+
+// 顺序栈基本操作演示
+void demoBasicStack() {
+    cout << "\n--- 顺序栈基本操作演示 ---" << endl;
+    SqStack S;
+    SElemType e;
+
+    if (InitStack(S) == OK) {
+        cout << "栈初始化成功！" << endl;
+    }
+
+    Push(S, 10);
+    Push(S, 20);
+    Push(S, 30);
+    cout << "入栈元素：10、20、30" << endl;
+
+    if (GetTop(S, e) == OK) {
+        cout << "当前栈顶元素：" << e << endl;
+    }
+
+    if (Pop(S, e) == OK) {
+        cout << "出栈元素：" << e << endl;
+    }
+
+    if (GetTop(S, e) == OK) {
+        cout << "出栈后栈顶元素：" << e << endl;
+    }
+}
+
+// 数制转换演示
+void demoConversion() {
+    cout << "\n--- 数制转换演示 ---" << endl;
+    int decimal;
+    cout << "请输入一个非负十进制数：";
+    cin >> decimal;
+    if (decimal < 0) {
+        cout << "请输入非负数！" << endl;
+        return;
+    }
+    Conversion(decimal);
+}
+
+// 表达式求值演示
+void demoExpression() {
+    cout << "\n--- 表达式求值演示 ---" << endl;
+    cout << "请输入表达式（以=结束，输入单独的=退出）：" << endl;
+    string expr;
+    cin.ignore(); // 清除输入缓冲区
+
+    while (true) {
+        cout << "表达式：";
+        getline(cin, expr);
+        if (expr == "=") break;
+
+        try {
+            double result = evaluateExpression(expr);
+            cout << "结果：" << fixed << setprecision(2) << result << endl;
+        }
+        catch (exception& e) {
+            cout << "计算错误：" << e.what() << endl;
+        }
+    }
+}
+
+int main() {
+    int choice;
+    do {
+        showMenu();
+        cin >> choice;
+        switch (choice) {
+        case 1:
+            demoBasicStack();
+            break;
+        case 2:
+            demoConversion();
+            break;
+        case 3:
+            demoExpression();
+            break;
+        case 0:
+            cout << "感谢使用，再见！" << endl;
+            break;
+        default:
+            cout << "无效选择，请重新输入！" << endl;
+            break;
+        }
+    } while (choice != 0);
+
+    system("pause");
+    return 0;
+}

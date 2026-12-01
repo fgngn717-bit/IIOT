@@ -1,0 +1,22 @@
+{
+	"system" : {
+		"platform" : "windows64",
+		"os_name" : "Windows 10",
+		"os_version" : "10.0"
+	},
+	"error" : {
+		"executable" : "quartus_asm",
+		"comment" : "none",
+		"error_message" : "device != NULL",
+		"source_file" : "/quartus/pgm/pgmio/pgmio_pof.cpp",
+		"line" : "1039",
+		"stack_trace" : "\t0x7ffc34045212: pgm_pgmio + 0x125212 (?write_all_files@PGMIO_ASSEMBLER_SCRIBE@@SAXAEBVFIO_PATH@@PEAVPGMIO_BITFIELD@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAVPGMIO_FILE_OPTIONS@@PEAVPGMIO_SENSITIVITY_MAP@@PEBVPGMIO_PR_DATA@@PEBVPGMIO_PRESERVATION_DATA@@PEAV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@5@@Z + 0x82)\n\t0x7ffc3829b3d4: comp_asm + 0x12b3d4 (?asm_write_device_file@@YAXPEAVPGMIO_BITFIELD@@PEAVPGMIO_ASD_DATA@@PEAVCDB_CHIP_DB_ENTRY@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@W4ASM_DEVICE_TYPE@@PEBVASM_OPTION_REGISTER_CZAR@@PEBVASM_IO_ISP_CLAMP_MONITOR@@PEBVPGMIO_PR_DATA@@PEBVPGMIO_PRESERVATION_DATA@@AEAV45@9_NPEBVASM_RPT_DATA_CACHE@@PEAVCMP_FACADE@@@Z + 0x9d4)\n\t0x7ffc383470c3: comp_asm + 0x1d70c3 (?assemble_dev_device@@YAXPEAVCMP_FACADE@@PEAVCDB_CHIP_DB_ENTRY@@PEAVASMCC_NETLIST_FAQ@@PEAVASM_OPTIONS@@KW4DEV_FAMILY_ENUM@@4PEAVCGA_INTERFACE@@AEBVFIO_PATH@@@Z + 0x17f3)\n\t0x7ffc38340ee6: comp_asm + 0x1d0ee6 (?asm_assemble@@YAHPEAVCMP_FACADE@@KAEA_NAEBVFIO_PATH@@@Z + 0x466)\n\t0x7ff7d25c3483: quartus_asm + 0x3483 (?execute@QASM_FRAMEWORK@@UEAA_NXZ + 0x73)\n\t0x7ffc979212bc: comp_qexe + 0x112bc (qexe_do_normal + 0x1ec)\n\t0x7ffc97926142: comp_qexe + 0x16142 (qexe_run + 0x432)\n\t0x7ffc97926e51: comp_qexe + 0x16e51 (?qexe_standard_main@@YAHPEAVQEXE_FRAMEWORK@@PEAPEBUQEXE_OPTION_DEFINITION@@HPEAPEBD@Z + 0xc1)\n\t0x7ff7d25c5c73: quartus_asm + 0x5c73 (?qasm_main@@YAHHPEAPEBD@Z + 0xa3)\n\t0x7ffc906a2e98: CCL_MSG + 0x12e98 (?msg_main_thread@@YAPEAXPEAX@Z + 0x18)\n\t0x7ffc906a467e: CCL_MSG + 0x1467e (?msg_thread_wrapper@@YAPEAXP6APEAXPEAX@Z0@Z + 0x6e)\n\t0x7ffd21836660: ccl_mem + 0x16660 (?mem_thread_wrapper@@YAPEAXP6APEAXPEAX@Z0@Z + 0x70)\n\t0x7ffc906a2761: CCL_MSG + 0x12761 (?msg_exe_main@@YAHHPEAPEBDP6AHH0@Z@Z + 0xa1)\n\t0x7ff7d25c8146: quartus_asm + 0x8146 (__tmainCRTStartup + 0x10e)\n\t0x7ffd2be3e956: KERNEL32 + 0x2e956 (BaseThreadInitThunk + 0x16)\n\t0x7ffd2d2a427b: ntdll + 0x427b (RtlUserThreadStart + 0x2b)\n",
+		"subsystem" : "PGMIO"
+	},
+	"quartus" : {
+		"quartus_bits" : "64",
+		"version" : "18.1.0",
+		"build" : "625",
+		"edition" : "Standard Edition"
+	}
+}

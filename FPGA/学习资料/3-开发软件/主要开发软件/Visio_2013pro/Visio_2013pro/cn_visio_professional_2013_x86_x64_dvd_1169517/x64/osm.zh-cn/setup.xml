@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--_MODULUS=D8o7QCb71d/ppVIsM5sBQfaXLTJNGa4fGhXsnq8kWLgYmz4sDzbtgOmrxd90aomktVN81Kqx7RDQOQiG1TFs+ZlzqCnWvRhot/vgp59nW3akca13srRcY6Ml3vfTcyMDLYZzrNrmjtdxupzCnBfUxkMfK1vQAohCeb0DIO7XrWE=-->
+<!--_SIG=f81f9HT3vAqVbX4DMjHSqkV6XwElConTzVLVwOyp5Jd3sMbiI1oCO9NGX2CknVcbZIUwLrnoGf/Nc9bjd2eLX5tvnqyR1d1ou1AYu+likac1clrLJUOtibi6QmnQY8/pEFz9A5WSf3fQcg3RvudvRz9bIchALjQ9Hgunyqo/ujA=-->
+<Setup Id="OSM.zh-cn" Type="AddOn" Keyword="OSMMUI" Culture="zh-cn">
+	<Option Id="AlwaysInstalled" DefaultState="Local" DisallowAbsent="yes" DisallowAdvertise="yes" Hidden="yes"/>
+	<Option Id="Gimme_OnDemandData" DefaultState="Local" DisallowAbsent="yes" DisallowAdvertise="yes" Hidden="yes"/>
+	<Option Id="ProductFiles" DefaultState="Local" DisallowAbsent="yes" DisallowAdvertise="no">
+		<Option Id="TOOLSFiles" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="no">
+			<Option Id="OsmSKUMain" DefaultState="Local" DisallowAbsent="no" DisallowAdvertise="yes" PreReq="IsProPlus;IsStandard;IsMondo;IsAccess;IsExcel;IsInfoPath;IsOneNote;IsOutlook;IsPowerPoint;IsPrjPro;IsPrjStd;IsPublisher;IsVisPro;IsVisStd;IsWord;IsProPlusR;IsStandardR;IsAccessR;IsExcelR;IsInfoPathR;IsOneNoteR;IsOutlookR;IsPowerPointR;IsPrjProR;IsPrjStdR;IsPublisherR;IsVisProR;IsVisStdR;IsWordR;IsC2RPackageOnMachineOSM"/>
+		</Option>
+	</Option>
+	<PackageRef Path="OSMMUI.xml"/>
+	<LocalCache DownloadCode="{90150000-00E1-0804-1000-0000000FF1CE}" SkuComponentDirectory="OSM.zh-cn">
+		<File Id="OSMMUI.xml" MD5="1C314D6D46707D1DBDFCD6ABE0293449" Size="0" RelativeCachePath="OSMMUI.xml" RelativeSourcePath="OSMMUI.xml"/>
+		<File Id="OSMMUI.msi" MD5="C9E9EC0A57A9D912491CF6FE79C01332" Size="974848" RelativeCachePath="OSMMUI.msi" RelativeSourcePath="OSMMUI.msi"/>
+		<File Id="OSMMUI.cab" MD5="58B43B93614D0BEA73FBE201A880812F" Size="16659" RelativeCachePath="OSMMUI.cab" RelativeSourcePath="OSMMUI.cab"/>
+		<File Id="Setup.xml" MD5="" Size="" RelativeCachePath="Setup.xml" RelativeSourcePath="Setup.xml"/>
+	</LocalCache>
+</Setup>
