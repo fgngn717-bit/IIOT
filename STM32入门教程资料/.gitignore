@@ -1,0 +1,26 @@
+# Local-only files and sensitive configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.git/
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Temporary files, backups, and local editor state
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+*.uvguix.*
+*.log
+
+# Preserve linker scripts and documentation required by these examples
+!*.sct
+!*.htm
+*.build_log.htm
